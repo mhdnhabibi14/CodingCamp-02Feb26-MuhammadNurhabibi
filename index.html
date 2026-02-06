@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Todo List</h1>
+
+    <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Add a todo...">
+
+        <select id="statusInput">
+            <option value="">--Pilih Status--</option>
+            <option value="pending">Pending</option>
+            <option value="completed">Completed</option>
+        </select>
+
+        <input type="date" id="dateInput">
+        <button id="addBtn">+</button>
+    </div>
+
+    <div class="actions-top">
+        <input type="text" id="searchInput" placeholder="Search filter task, date, or status...">
+        <button id="deleteAllBtn">Delete All</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Task</th>
+                <th>Due Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="taskList">
+            <tr>
+                <td colspan="4" class="empty">No task found</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
